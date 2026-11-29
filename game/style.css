@@ -1,0 +1,48 @@
+/* Lullock — a dim, low-contrast bedtime palette. Nothing here flashes. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: #070a18;
+  color: #dfe3f2;
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+#stage { position: relative; width: min(1280px, 100vw); aspect-ratio: 1280 / 800; }
+#game { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#game.dragging { cursor: grabbing; }
+.overlay {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center; padding: 0 12%;
+  background: rgba(7, 10, 24, 0.25);
+}
+.overlay.hidden { display: none; }
+.eyebrow {
+  margin: 0 0 14px;
+  font-family: system-ui, sans-serif;
+  font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase;
+  color: #9aa3c4;
+}
+h1, h2 { margin: 0 0 16px; font-weight: 400; letter-spacing: 0.04em; }
+h1 { font-size: 64px; color: #f5ead0; }
+h2 { font-size: 52px; color: #f5ead0; }
+.lede { margin: 0 0 28px; font-size: 19px; line-height: 1.7; color: #c9cede; max-width: 560px; }
+button {
+  font-family: system-ui, sans-serif; font-size: 16px;
+  color: #f5ead0; background: rgba(245, 234, 208, 0.10);
+  border: 1px solid rgba(245, 234, 208, 0.45); border-radius: 999px;
+  padding: 13px 30px; cursor: pointer;
+}
+button:hover { background: rgba(245, 234, 208, 0.20); }
+button:focus-visible { outline: 2px solid #f5ead0; outline-offset: 3px; }
+.hint { margin: 22px 0 0; font-size: 14px; color: #8d94b3; line-height: 1.6; }
+#caption {
+  position: absolute; left: 0; right: 0; bottom: 26px;
+  margin: 0; text-align: center;
+  font-size: 17px; letter-spacing: 0.06em; color: #c9cede;
+  pointer-events: none;
+}
